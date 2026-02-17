@@ -1,7 +1,7 @@
 import requests
 import csv
 
-URL = "https://openlibrary.org/search.json"
+URL:str = "https://openlibrary.org/search.json"
 
 selected_books = []
 seen_ids = set()
